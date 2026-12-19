@@ -1,0 +1,646 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0963C5084414F5B4BD3F87E9 /* BudgetEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CBE0968D57DAB2CA317AC7 /* BudgetEditorScreen.swift */; };
+		0A2B3F95CEA40C2D5C143318 /* ReportsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AD8DAF8336D43BF8BF9E734 /* ReportsScreen.swift */; };
+		113A058C91B3D2E16E9AB16B /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F54E208B0FADC9EBD0895FA /* SettingsScreen.swift */; };
+		1363C2C452CBCA8D108258A2 /* SessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1239D4FDB8B8B6F6409A6F9C /* SessionViewModel.swift */; };
+		217D7E115E229601261445B1 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520CA6C31BC799F21D2A0740 /* OnboardingScreen.swift */; };
+		250ADB25BC67DE3EC7C0B3FA /* LockScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279E5273EC0166DAE5F087DB /* LockScreen.swift */; };
+		2637D3F54BEED7E38D3B6B20 /* FinoraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7ACF8CF6C866E309DE9B1B /* FinoraApp.swift */; };
+		2705A3E56D7A120DBFC067C5 /* ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09EA63E64A19714E36497685 /* ProfileScreen.swift */; };
+		39991E3D646A3ECAFA010B95 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0EFD33931D7CB5F99CA24C /* DesignSystem.swift */; };
+		3ABCEEA106B2ACF05526B03A /* FinoraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CD47E23705CDD10A56AC814 /* FinoraTests.swift */; };
+		3C8C6002B0933B64418236D2 /* DeviceAuthentication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B0C18ADF933C1AA462FB51 /* DeviceAuthentication.swift */; };
+		3EDC1B6D15C41394602C58F1 /* FinanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C88C310E6C357A144C180D6 /* FinanceViewModel.swift */; };
+		46CD5DB8C8C3DE1A70E6D931 /* InsightsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 874AD508B63A8CFD9EC78B97 /* InsightsScreen.swift */; };
+		4FC12B85F576DE94325319C4 /* TransactionDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5177C865DB064655B424C1CB /* TransactionDetailScreen.swift */; };
+		54E66D9B669D46912670E96B /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76184BB603F61D57B67CCDD1 /* Keychain.swift */; };
+		594EBFF68C8FF3B719A27706 /* ConverterScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5598D617D4E526839CAF40CB /* ConverterScreen.swift */; };
+		87392CC8E9F4733EB24B7525 /* FinanceCore in Frameworks */ = {isa = PBXBuildFile; productRef = CD797385F75C04FEAF2B87E1 /* FinanceCore */; };
+		8E41055FA07E6312BBD0E2F5 /* TransactionEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD4F014CF466892DC236B486 /* TransactionEditorScreen.swift */; };
+		975896EE5C7E561F19A9FB58 /* FinanceCore in Frameworks */ = {isa = PBXBuildFile; productRef = 55DF18CD36EEDF00A78E1B87 /* FinanceCore */; };
+		A7A4376C55D3729CC855A138 /* DashboardScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0630E55B7D3323A200FE5E62 /* DashboardScreen.swift */; };
+		A94999F64372CA330911124C /* ExchangeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2650AB5AB69EDE81D6F660CC /* ExchangeService.swift */; };
+		BA51518548F894B2C81DBE3F /* TransactionsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA0129F9F3FB45D4EAE6D802 /* TransactionsScreen.swift */; };
+		BAD52151E0C5C13FAFB75693 /* AboutScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD022A3110B1FDB3AC6B53A2 /* AboutScreen.swift */; };
+		C9D3758DF3B1506B8B3FE6C3 /* ReportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A4D1157888E5A35A8AF71D /* ReportService.swift */; };
+		CAB3E6ABCBBACEC0E88FBADD /* LedgerRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342E3DBB6ECBC018B25D3999 /* LedgerRepository.swift */; };
+		CBB7B708D0CCFCC28F00ACEC /* BudgetsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CECDE4F8C3A9FA7A64D75CB0 /* BudgetsScreen.swift */; };
+		D3372F2AA9D1385CB124ABAF /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA932634853017D69B616E8 /* ReminderService.swift */; };
+		E1B9D05BFEA61B3A695607F4 /* FinoraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4F1EE11FEFF0DF36E06618 /* FinoraUITests.swift */; };
+		FB90684E69A6C96ED866993E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3685E330EC5277A9DD5661C6 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0F625957BCC48AF9A16EA545 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5812DE73B6F2D5D65D8FA6BA;
+			remoteInfo = Finora;
+		};
+		93FA249940A9CCB367587FD3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5812DE73B6F2D5D65D8FA6BA;
+			remoteInfo = Finora;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		060E8BEE079A3FE9C14662BC /* Finora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Finora.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0630E55B7D3323A200FE5E62 /* DashboardScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DashboardScreen.swift; path = Finora/Features/DashboardScreen.swift; sourceTree = SOURCE_ROOT; };
+		09EA63E64A19714E36497685 /* ProfileScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileScreen.swift; path = Finora/Features/ProfileScreen.swift; sourceTree = SOURCE_ROOT; };
+		1239D4FDB8B8B6F6409A6F9C /* SessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SessionViewModel.swift; path = Finora/App/SessionViewModel.swift; sourceTree = SOURCE_ROOT; };
+		1B4F1EE11FEFF0DF36E06618 /* FinoraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FinoraUITests.swift; path = FinoraUITests/FinoraUITests.swift; sourceTree = SOURCE_ROOT; };
+		2650AB5AB69EDE81D6F660CC /* ExchangeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExchangeService.swift; path = Finora/Services/ExchangeService.swift; sourceTree = SOURCE_ROOT; };
+		279E5273EC0166DAE5F087DB /* LockScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LockScreen.swift; path = Finora/Features/LockScreen.swift; sourceTree = SOURCE_ROOT; };
+		342E3DBB6ECBC018B25D3999 /* LedgerRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LedgerRepository.swift; path = Finora/Data/LedgerRepository.swift; sourceTree = SOURCE_ROOT; };
+		3685E330EC5277A9DD5661C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Finora/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		3C88C310E6C357A144C180D6 /* FinanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FinanceViewModel.swift; path = Finora/App/FinanceViewModel.swift; sourceTree = SOURCE_ROOT; };
+		4CD47E23705CDD10A56AC814 /* FinoraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FinoraTests.swift; path = FinoraTests/FinoraTests.swift; sourceTree = SOURCE_ROOT; };
+		5177C865DB064655B424C1CB /* TransactionDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TransactionDetailScreen.swift; path = Finora/Features/TransactionDetailScreen.swift; sourceTree = SOURCE_ROOT; };
+		520CA6C31BC799F21D2A0740 /* OnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OnboardingScreen.swift; path = Finora/Features/OnboardingScreen.swift; sourceTree = SOURCE_ROOT; };
+		5598D617D4E526839CAF40CB /* ConverterScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ConverterScreen.swift; path = Finora/Features/ConverterScreen.swift; sourceTree = SOURCE_ROOT; };
+		6AD8DAF8336D43BF8BF9E734 /* ReportsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReportsScreen.swift; path = Finora/Features/ReportsScreen.swift; sourceTree = SOURCE_ROOT; };
+		76184BB603F61D57B67CCDD1 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Keychain.swift; path = Finora/Services/Keychain.swift; sourceTree = SOURCE_ROOT; };
+		78A4D1157888E5A35A8AF71D /* ReportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReportService.swift; path = Finora/Services/ReportService.swift; sourceTree = SOURCE_ROOT; };
+		838AA04C2A230D33D7B27E5A /* FinoraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinoraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		874AD508B63A8CFD9EC78B97 /* InsightsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InsightsScreen.swift; path = Finora/Features/InsightsScreen.swift; sourceTree = SOURCE_ROOT; };
+		88B0C18ADF933C1AA462FB51 /* DeviceAuthentication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceAuthentication.swift; path = Finora/Services/DeviceAuthentication.swift; sourceTree = SOURCE_ROOT; };
+		8D0EFD33931D7CB5F99CA24C /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DesignSystem.swift; path = Finora/Design/DesignSystem.swift; sourceTree = SOURCE_ROOT; };
+		8F54E208B0FADC9EBD0895FA /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsScreen.swift; path = Finora/Features/SettingsScreen.swift; sourceTree = SOURCE_ROOT; };
+		9F7ACF8CF6C866E309DE9B1B /* FinoraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FinoraApp.swift; path = Finora/App/FinoraApp.swift; sourceTree = SOURCE_ROOT; };
+		AAA932634853017D69B616E8 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReminderService.swift; path = Finora/Services/ReminderService.swift; sourceTree = SOURCE_ROOT; };
+		CD4F014CF466892DC236B486 /* TransactionEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TransactionEditorScreen.swift; path = Finora/Features/TransactionEditorScreen.swift; sourceTree = SOURCE_ROOT; };
+		CECDE4F8C3A9FA7A64D75CB0 /* BudgetsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BudgetsScreen.swift; path = Finora/Features/BudgetsScreen.swift; sourceTree = SOURCE_ROOT; };
+		D15FDAC7E1F71966ACBB1725 /* FinoraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinoraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4CBE0968D57DAB2CA317AC7 /* BudgetEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BudgetEditorScreen.swift; path = Finora/Features/BudgetEditorScreen.swift; sourceTree = SOURCE_ROOT; };
+		EA0129F9F3FB45D4EAE6D802 /* TransactionsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TransactionsScreen.swift; path = Finora/Features/TransactionsScreen.swift; sourceTree = SOURCE_ROOT; };
+		FD022A3110B1FDB3AC6B53A2 /* AboutScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AboutScreen.swift; path = Finora/Features/AboutScreen.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9E4CD1AC01AB6CA7BE0AC716 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87392CC8E9F4733EB24B7525 /* FinanceCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD014FCE1C0EA140483CD174 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E57FD4FAB491F9C2FCAEDFDA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				975896EE5C7E561F19A9FB58 /* FinanceCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		121002534372D979C30351EB /* Finora */ = {
+			isa = PBXGroup;
+			children = (
+				47F5C2EA6CAEBAE2BC5B6393 /* App */,
+				97F2D9B6DF0993DAE1CA9C0A /* Data */,
+				D6CACB9E828F9B0C2D63D421 /* Design */,
+				26C4F4EE36B166B950FED3F2 /* Features */,
+				BE1EEAB8357ACDF8A39ED7BF /* Services */,
+				3685E330EC5277A9DD5661C6 /* Assets.xcassets */,
+			);
+			name = Finora;
+			sourceTree = "<group>";
+		};
+		26C4F4EE36B166B950FED3F2 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FD022A3110B1FDB3AC6B53A2 /* AboutScreen.swift */,
+				E4CBE0968D57DAB2CA317AC7 /* BudgetEditorScreen.swift */,
+				CECDE4F8C3A9FA7A64D75CB0 /* BudgetsScreen.swift */,
+				5598D617D4E526839CAF40CB /* ConverterScreen.swift */,
+				0630E55B7D3323A200FE5E62 /* DashboardScreen.swift */,
+				874AD508B63A8CFD9EC78B97 /* InsightsScreen.swift */,
+				279E5273EC0166DAE5F087DB /* LockScreen.swift */,
+				520CA6C31BC799F21D2A0740 /* OnboardingScreen.swift */,
+				09EA63E64A19714E36497685 /* ProfileScreen.swift */,
+				6AD8DAF8336D43BF8BF9E734 /* ReportsScreen.swift */,
+				8F54E208B0FADC9EBD0895FA /* SettingsScreen.swift */,
+				5177C865DB064655B424C1CB /* TransactionDetailScreen.swift */,
+				CD4F014CF466892DC236B486 /* TransactionEditorScreen.swift */,
+				EA0129F9F3FB45D4EAE6D802 /* TransactionsScreen.swift */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		47F5C2EA6CAEBAE2BC5B6393 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3C88C310E6C357A144C180D6 /* FinanceViewModel.swift */,
+				9F7ACF8CF6C866E309DE9B1B /* FinoraApp.swift */,
+				1239D4FDB8B8B6F6409A6F9C /* SessionViewModel.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		97F2D9B6DF0993DAE1CA9C0A /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				342E3DBB6ECBC018B25D3999 /* LedgerRepository.swift */,
+			);
+			name = Data;
+			sourceTree = "<group>";
+		};
+		BE1EEAB8357ACDF8A39ED7BF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				88B0C18ADF933C1AA462FB51 /* DeviceAuthentication.swift */,
+				2650AB5AB69EDE81D6F660CC /* ExchangeService.swift */,
+				76184BB603F61D57B67CCDD1 /* Keychain.swift */,
+				AAA932634853017D69B616E8 /* ReminderService.swift */,
+				78A4D1157888E5A35A8AF71D /* ReportService.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		C083F567431E648820F3FAF0 /* FinoraTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CD47E23705CDD10A56AC814 /* FinoraTests.swift */,
+			);
+			name = FinoraTests;
+			sourceTree = "<group>";
+		};
+		D57FFD9B815190DA51E9B4CE /* FinoraUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1B4F1EE11FEFF0DF36E06618 /* FinoraUITests.swift */,
+			);
+			name = FinoraUITests;
+			sourceTree = "<group>";
+		};
+		D6CACB9E828F9B0C2D63D421 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				8D0EFD33931D7CB5F99CA24C /* DesignSystem.swift */,
+			);
+			name = Design;
+			sourceTree = "<group>";
+		};
+		E50290A24C49A459B43487C5 = {
+			isa = PBXGroup;
+			children = (
+				121002534372D979C30351EB /* Finora */,
+				C083F567431E648820F3FAF0 /* FinoraTests */,
+				D57FFD9B815190DA51E9B4CE /* FinoraUITests */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				060E8BEE079A3FE9C14662BC /* Finora.app */,
+				838AA04C2A230D33D7B27E5A /* FinoraTests.xctest */,
+				D15FDAC7E1F71966ACBB1725 /* FinoraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5812DE73B6F2D5D65D8FA6BA /* Finora */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 32E2C58B80CB03D6AFB515C9 /* Build configuration list for PBXNativeTarget "Finora" */;
+			buildPhases = (
+				34294D1EDBA52375666FCEE5 /* Sources */,
+				E57FD4FAB491F9C2FCAEDFDA /* Frameworks */,
+				02EBEFAECAD52C7C4755C380 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Finora;
+			packageProductDependencies = (
+				55DF18CD36EEDF00A78E1B87 /* FinanceCore */,
+			);
+			productName = Finora;
+			productReference = 060E8BEE079A3FE9C14662BC /* Finora.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8722E50E2BC4517C3C2A765B /* FinoraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E32837229AD4665B1E848836 /* Build configuration list for PBXNativeTarget "FinoraTests" */;
+			buildPhases = (
+				0DC64E2CC2D0531D96BBA34C /* Sources */,
+				9E4CD1AC01AB6CA7BE0AC716 /* Frameworks */,
+				5B8628CF24899F6471663D17 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6AA200DCA574A0FC11AB4A10 /* PBXTargetDependency */,
+			);
+			name = FinoraTests;
+			packageProductDependencies = (
+				CD797385F75C04FEAF2B87E1 /* FinanceCore */,
+			);
+			productName = FinoraTests;
+			productReference = 838AA04C2A230D33D7B27E5A /* FinoraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9C08FC02ECB8AC0357600E29 /* FinoraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C90383CA367588A566243580 /* Build configuration list for PBXNativeTarget "FinoraUITests" */;
+			buildPhases = (
+				9D113FBC225D03E8D83FD6E1 /* Sources */,
+				DD014FCE1C0EA140483CD174 /* Frameworks */,
+				E3B79692A74934D3CF3CA627 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				381DC27F5D297B9CEDA72B58 /* PBXTargetDependency */,
+			);
+			name = FinoraUITests;
+			packageProductDependencies = (
+			);
+			productName = FinoraUITests;
+			productReference = D15FDAC7E1F71966ACBB1725 /* FinoraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					5812DE73B6F2D5D65D8FA6BA = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					8722E50E2BC4517C3C2A765B = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5812DE73B6F2D5D65D8FA6BA;
+					};
+					9C08FC02ECB8AC0357600E29 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5812DE73B6F2D5D65D8FA6BA;
+					};
+				};
+			};
+			buildConfigurationList = 58BC0B3212E180EF4DCCBAEC /* Build configuration list for PBXProject "Finora" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+			);
+			mainGroup = E50290A24C49A459B43487C5;
+			packageReferences = (
+				582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "FinanceCore" */,
+			);
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5812DE73B6F2D5D65D8FA6BA /* Finora */,
+				8722E50E2BC4517C3C2A765B /* FinoraTests */,
+				9C08FC02ECB8AC0357600E29 /* FinoraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		02EBEFAECAD52C7C4755C380 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB90684E69A6C96ED866993E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B8628CF24899F6471663D17 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3B79692A74934D3CF3CA627 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0DC64E2CC2D0531D96BBA34C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3ABCEEA106B2ACF05526B03A /* FinoraTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34294D1EDBA52375666FCEE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EDC1B6D15C41394602C58F1 /* FinanceViewModel.swift in Sources */,
+				2637D3F54BEED7E38D3B6B20 /* FinoraApp.swift in Sources */,
+				1363C2C452CBCA8D108258A2 /* SessionViewModel.swift in Sources */,
+				CAB3E6ABCBBACEC0E88FBADD /* LedgerRepository.swift in Sources */,
+				39991E3D646A3ECAFA010B95 /* DesignSystem.swift in Sources */,
+				BAD52151E0C5C13FAFB75693 /* AboutScreen.swift in Sources */,
+				0963C5084414F5B4BD3F87E9 /* BudgetEditorScreen.swift in Sources */,
+				CBB7B708D0CCFCC28F00ACEC /* BudgetsScreen.swift in Sources */,
+				594EBFF68C8FF3B719A27706 /* ConverterScreen.swift in Sources */,
+				A7A4376C55D3729CC855A138 /* DashboardScreen.swift in Sources */,
+				46CD5DB8C8C3DE1A70E6D931 /* InsightsScreen.swift in Sources */,
+				250ADB25BC67DE3EC7C0B3FA /* LockScreen.swift in Sources */,
+				217D7E115E229601261445B1 /* OnboardingScreen.swift in Sources */,
+				2705A3E56D7A120DBFC067C5 /* ProfileScreen.swift in Sources */,
+				0A2B3F95CEA40C2D5C143318 /* ReportsScreen.swift in Sources */,
+				113A058C91B3D2E16E9AB16B /* SettingsScreen.swift in Sources */,
+				4FC12B85F576DE94325319C4 /* TransactionDetailScreen.swift in Sources */,
+				8E41055FA07E6312BBD0E2F5 /* TransactionEditorScreen.swift in Sources */,
+				BA51518548F894B2C81DBE3F /* TransactionsScreen.swift in Sources */,
+				3C8C6002B0933B64418236D2 /* DeviceAuthentication.swift in Sources */,
+				A94999F64372CA330911124C /* ExchangeService.swift in Sources */,
+				54E66D9B669D46912670E96B /* Keychain.swift in Sources */,
+				D3372F2AA9D1385CB124ABAF /* ReminderService.swift in Sources */,
+				C9D3758DF3B1506B8B3FE6C3 /* ReportService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D113FBC225D03E8D83FD6E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1B9D05BFEA61B3A695607F4 /* FinoraUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		381DC27F5D297B9CEDA72B58 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5812DE73B6F2D5D65D8FA6BA /* Finora */;
+			targetProxy = 93FA249940A9CCB367587FD3 /* PBXContainerItemProxy */;
+		};
+		6AA200DCA574A0FC11AB4A10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5812DE73B6F2D5D65D8FA6BA /* Finora */;
+			targetProxy = 0F625957BCC48AF9A16EA545 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1024F4AB3102491825880897 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Finora.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Finora";
+			};
+			name = Debug;
+		};
+		83DA2C6E8A0527CBD4140574 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		93E21D45DC05D60ED652515D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Finora;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Authenticate to unlock your personal finance ledger.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		AB94CBD004EAEA3AC2C5135C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Finora;
+			};
+			name = Release;
+		};
+		DAAE278CA2E2D8BE7D22D5B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DD8A425C3BBBA62BC03CE31C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Finora.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Finora";
+			};
+			name = Release;
+		};
+		F900B83B218D0766F4EF058D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Finora;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Authenticate to unlock your personal finance ledger.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		FB97E5AAA3FBFE6543DD184F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rmztech.finora.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Finora;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		32E2C58B80CB03D6AFB515C9 /* Build configuration list for PBXNativeTarget "Finora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93E21D45DC05D60ED652515D /* Debug */,
+				F900B83B218D0766F4EF058D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		58BC0B3212E180EF4DCCBAEC /* Build configuration list for PBXProject "Finora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAAE278CA2E2D8BE7D22D5B1 /* Debug */,
+				83DA2C6E8A0527CBD4140574 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C90383CA367588A566243580 /* Build configuration list for PBXNativeTarget "FinoraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB97E5AAA3FBFE6543DD184F /* Debug */,
+				AB94CBD004EAEA3AC2C5135C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E32837229AD4665B1E848836 /* Build configuration list for PBXNativeTarget "FinoraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1024F4AB3102491825880897 /* Debug */,
+				DD8A425C3BBBA62BC03CE31C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "FinanceCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = FinanceCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		55DF18CD36EEDF00A78E1B87 /* FinanceCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "FinanceCore" */;
+			productName = FinanceCore;
+		};
+		CD797385F75C04FEAF2B87E1 /* FinanceCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 582681C2EAE02B3F3D399C0C /* XCLocalSwiftPackageReference "FinanceCore" */;
+			productName = FinanceCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

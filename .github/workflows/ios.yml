@@ -1,0 +1,39 @@
+name: iOS
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  domain:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Foundation domain tests
+        run: swift test --package-path FinanceCore
+  ios:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select available iPhone simulator
+        id: simulator
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, subprocess
+          sims = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))
+          devices = [d for runtime, values in sims["devices"].items() if "iOS" in runtime for d in values if d.get("isAvailable") and "iPhone" in d["name"]]
+          if not devices:
+              raise SystemExit("No iPhone simulator available")
+          print("id=" + devices[0]["udid"])
+          PY
+      - name: Build and test on simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project Finora.xcodeproj -scheme Finora -configuration Debug \
+            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.id }}" \
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO \
+            -resultBundlePath FinoraTests.xcresult test
+      - name: Upload test result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcode-test-results
+          path: FinoraTests.xcresult
